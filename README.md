@@ -23,3 +23,8 @@ local multi-host Ollama routing and observability for BB.
 **[VariaQ](https://github.com/aaronphifer/variaq)** — reproducible classical,
 quantum, and hybrid optimization experiments with matched baselines and no
 quantum-advantage claims without evidence.
+
+**[FitFix](https://github.com/aaronphifer/FitFix)** — OrcaSlicer plugin that
+resizes holes and pockets so magnets, heat-set inserts, nuts and screws fit on
+the first print.  
+[Orca Plugin Hub](https://cloud.orcaslicer.com/p/496ca816cf1f)
